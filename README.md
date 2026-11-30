@@ -1,10 +1,11 @@
-# Sales Prediction with Machine Learning
+# All Machine Learning Projects
 
 ## Overview
-This project is a practice notebook for predicting sales using ML models. I explored Linear Regression and Decision Tree Regression.
+TitanicLogisticRegression is coursework from my Introduction to Machine Learning class. I learnt how to implement Logistic Regression from scratch.
+SuperMarketSales is a practice notebook for predicting sales using ML models. I explored Linear Regression and Decision Tree Regression.
 
 ## Dataset
-Kaggle Dataset: https://www.kaggle.com/competitions/store-sales-time-series-forecasting/data
+Supermarket Sales Kaggle Dataset: https://www.kaggle.com/competitions/store-sales-time-series-forecasting/data
 
 ## What I learnt:
 - Feature handling
